@@ -8,13 +8,13 @@ My Moto E 2020 (`ginna`) booted crDroid 6.15 with this kernel, and CPU-Z showed 
 
 ## How to install
 
-For the Moto E 2020 (`ginna`) already running **crDroid 6.15 (Android 10, 2021-02-15)** with an unlocked bootloader. Download `ginna-crdroid-2200-990mV-boot.img` and keep your known-good crDroid `boot.img` handy for rollback.
+For the Moto E 2020 (`ginna`) already running **crDroid 6.15 (Android 10, 2021-02-15)** with an unlocked bootloader. Download `ginna-crdroid-all8-2496-gpu900-boot.img` and keep your known-good crDroid `boot.img` handy for rollback.
 
 Reboot into the bootloader and run these from the folder containing the image:
 
 ```sh
 fastboot getvar current-slot
-fastboot flash boot ginna-crdroid-2200-990mV-boot.img
+fastboot flash boot ginna-crdroid-all8-2496-gpu900-boot.img
 ```
 
 Record the slot shown by the first command. If the flash succeeds, run `fastboot reboot`. If Android fails to start, flash your known-good `boot.img` back to the same slot. [Android Fastboot slot documentation](https://source.android.com/docs/core/ota/ab/ab_implement#kernel-slot-arguments)
