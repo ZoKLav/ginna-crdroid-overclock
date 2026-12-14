@@ -2,9 +2,9 @@
 
 I’m literally just seeing how far I can push this Moto E before things start exploding.
 
-My Moto E 2020 (`ginna`) booted crDroid 6.15 with this kernel, and CPU-Z showed all four performance cores at **2.208 GHz** with the kernel set to **990 mV**. It adds `interactive` and `ondemand_fast` and keeps the Chipone touchscreen fix.
+My Moto E 2020 (`ginna`) booted crDroid 6.15 with this kernel, and CPU-Z showed all four performance cores at **2.5** with the kernel set to **990 mV**. It adds `interactive` and `ondemand_fast` and keeps the Chipone touchscreen fix.
 
-![CPU-Z showing the four performance cores at 2.208 GHz](screenshots/Screenshot_20261207-230548091.jpg)
+![CPU-Z showing the four performance cores at 3.4 GHz](Screenshot_20261214-152211990.jpg)
 
 ## How to install
 
